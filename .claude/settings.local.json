@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdftotext -layout \"C:/Users/Ferryman/Desktop/111/【后台】电子图书馆管理系统后台项目需求文档+截图说明版 \\(1\\).pdf\" /tmp/backend_pdf.txt)",
+      "Read(//tmp/**)",
+      "Bash(pdftotext -layout \"C:/Users/Ferryman/Desktop/111/【前台】AI电子图书馆系统功能模块说明.pdf\" /tmp/frontend_pdf.txt)",
+      "Bash(pdftotext -layout -enc UTF-8 \"C:/Users/Ferryman/Desktop/111/【后台】电子图书馆管理系统后台项目需求文档+截图说明版 \\(1\\).pdf\" /tmp/backend_utf8.txt)",
+      "Bash(python3 -c ' *)",
+      "Bash(python -c ' *)",
+      "Bash(pdftotext -layout -enc UTF-8 \"C:/Users/Ferryman/Desktop/111/【前台】AI电子图书馆系统功能模块说明.pdf\" /tmp/frontend_utf8.txt)",
+      "Bash(npm install *)",
+      "Bash(npm -v)",
+      "Bash(mysql --version)",
+      "Bash($MYSQL_BIN *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000/api/schools)",
+      "Bash($MYSQL *)",
+      "Bash(pkill -f \"nodemon\")",
+      "Bash(pkill -f \"node src/app.js\")",
+      "Bash(node src/seed.js)",
+      "Bash(node src/app.js)",
+      "Bash(echo \"Backend PID: $!\")",
+      "Bash(netstat -ano)",
+      "Bash(awk '{print $NF}')",
+      "Bash(xargs -r taskkill -PID)",
+      "Bash(curl *)",
+      "Bash(pkill -f \"node src/app\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p123456 -e \"DROP DATABASE IF EXISTS ai_library; CREATE DATABASE ai_library DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\")",
+      "Bash(npx vite *)",
+      "Bash(node -e ' *)",
+      "Bash(taskkill -F -IM node.exe)"
+    ]
+  }
+}
